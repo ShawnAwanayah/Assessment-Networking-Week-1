@@ -9,13 +9,14 @@ test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
 test_postcode_functions.py .....................F......FFF......FFFFFFFF [ 98%]
 F                                                                        [100%]
 
-======================== 52 failed, 39 passed in 5.13s =========================
+======================== 52 failed, 39 passed in 3.40s =========================
 ************* Module postcode_cli
 postcode_cli.py:7:0: C0112: Empty function docstring (empty-docstring)
 postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
 postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
 postcode_cli.py:20:0: C0112: Empty function docstring (empty-docstring)
 postcode_cli.py:30:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+postcode_cli.py:36:11: C0121: Comparison 'completions == None' should be 'completions is None' (singleton-comparison)
 postcode_cli.py:39:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
 postcode_cli.py:20:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
 ************* Module postcode_functions
@@ -45,5 +46,5 @@ postcode_functions.py:4:0: W0611: Unused import os (unused-import)
 postcode_functions.py:5:0: W0611: Unused import json (unused-import)
 
 ------------------------------------------------------------------
-Your code has been rated at 5.51/10 (previous run: 5.51/10, +0.00)
+Your code has been rated at 5.38/10 (previous run: 5.38/10, +0.00)
 
