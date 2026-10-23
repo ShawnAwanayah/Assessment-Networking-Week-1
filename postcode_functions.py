@@ -87,6 +87,3 @@ def get_postcodes_details(postcodes: list[str]) -> dict:
     return postcode_details
 
 
-if __name__ == "__main__":
-    # print(validate_postcode("ls61jb"))
-    print(get_postcode_for_location(51.507, -0.127))
