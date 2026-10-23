@@ -33,8 +33,8 @@ def main():
             return f"{post_code.upper().strip()} is not a valid postcode."
     elif mode == "complete":
         completions = get_postcode_completions(post_code, 5)
-        if len(completions) == 0:
-            return f"No matches for {post_code}"
+        if completions == None:
+            return f"No matches for {post_code.upper()}."
         poss_postcodes = ""
         for i in range(len(completions)):
             poss_postcodes += f"{completions[i]}\n"
