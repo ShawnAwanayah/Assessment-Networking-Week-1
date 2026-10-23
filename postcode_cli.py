@@ -5,11 +5,11 @@ from postcode_functions import get_postcode_completions, validate_postcode
 
 
 def parse_arguments() -> Namespace:
-    """"""
+    """Takes the arguements from the CL"""
     """Builds the parser and returns the arguments
      the user provided"""
     parser = ArgumentParser(
-        description="")
+        description="postcode validater/ completer")
     parser.add_argument(
         "--mode", "-m", help="only accepts validate or complete", required=True, type=str)
     parser.add_argument(
@@ -18,11 +18,12 @@ def parse_arguments() -> Namespace:
 
 
 def main():
-    """"""
+    """Using the CL arguments it will either validate a
+    post code or output a list of 5 complete post codes
+    from the user's input"""
     args = parse_arguments()
     post_code = args.postcode.strip()
     mode = args.mode.strip()
-    # print(post_code)
     while mode.lower() not in ["validate", "complete"]:
         mode = input("You must chose either(validate/complete)")
         mode.lower()

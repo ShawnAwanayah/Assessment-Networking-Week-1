@@ -22,7 +22,7 @@ def save_cache(cache: dict):
 
 
 def validate_postcode(postcode: str) -> bool:
-    """"""
+    """Checks to see if a given string is a real UK postcode"""
     base_url = "https://api.postcodes.io/postcodes"
 
     if not isinstance(postcode, str):
@@ -38,7 +38,7 @@ def validate_postcode(postcode: str) -> bool:
 
 
 def get_postcode_for_location(lat: float, long: float) -> str:
-    """"""
+    """Finds the postcode by a given longitude and lattitude"""
 
     base_url = "https://api.postcodes.io/postcodes"
 
@@ -53,7 +53,8 @@ def get_postcode_for_location(lat: float, long: float) -> str:
 
 
 def get_postcode_completions(postcode_start: str, limit=10) -> list[str]:
-    """"""
+    """From the beginnings of a postcode the function will return a list of default
+    10 items of post codes containing that string"""
     base_url = "https://api.postcodes.io/postcodes"
     if not isinstance(postcode_start, str):
         raise TypeError("Function expects a string.")
@@ -66,7 +67,9 @@ def get_postcode_completions(postcode_start: str, limit=10) -> list[str]:
 
 
 def get_postcodes_details(postcodes: list[str]) -> dict:
-    """"""
+    """ From a list of postcodes it the function will make a dictionary
+    of the postcodes containing all of the street information 
+    """
     all_details = {}
     base_url = "https://api.postcodes.io/postcodes"
     if not isinstance(postcodes, list):
@@ -76,7 +79,7 @@ def get_postcodes_details(postcodes: list[str]) -> dict:
             raise req.exceptions.HTTPError("Unable to access API.")
         elif not isinstance(postcode, str):
             raise TypeError("Function expects a list of strings.")
-    all_details = {"postcodes": postcodes}
+    all_details = {"result": postcodes}
     response = req.post(f"{base_url}", json=all_details)
     if response.status_code == 500:
         raise req.exceptions.HTTPError("Unable to access API.")
