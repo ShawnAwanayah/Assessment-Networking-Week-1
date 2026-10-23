@@ -13,23 +13,24 @@ def parse_arguments() -> Namespace:
     parser.add_argument(
         "--mode", "-m", help="only accepts validate or complete", required=True, type=str)
     parser.add_argument(
-        "postcode",  help="optional argument for whether to export or not", required=True, type=str)
+        "postcode",  help="optional argument for whether to export or not", type=str)
     return parser.parse_args()
 
 
 def main():
     """"""
     args = parse_arguments()
-    post_code = args.postcode
-    mode = args.mode
-    while mode.lower() != "validate" or mode.lower() != "complete":
+    post_code = args.postcode.strip()
+    mode = args.mode.strip()
+    # print(post_code)
+    while mode.lower() not in ["validate", "complete"]:
         mode = input("You must chose either(validate/complete)")
         mode.lower()
     if mode == "validate":
         if validate_postcode(post_code):
-            return f"{post_code} is a valid postcode."
+            return f"{post_code.upper().strip()} is a valid postcode."
         else:
-            return f"{post_code} is not a valid postcode."
+            return f"{post_code.upper().strip()} is not a valid postcode."
     elif mode == "complete":
         completions = get_postcode_completions(post_code, 5)
         if len(completions) == 0:
