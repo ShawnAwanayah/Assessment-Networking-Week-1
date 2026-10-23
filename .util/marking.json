@@ -1,6 +1,6 @@
 {
-    "passing_tests": 39,
+    "passing_tests": 47,
     "total_tests": 91,
-    "pylint_score": 5.38,
-    "total_score_percent": 43.95
+    "pylint_score": 6.07,
+    "total_score_percent": 52.55
 }
