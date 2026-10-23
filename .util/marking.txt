@@ -9,7 +9,7 @@ test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
 test_postcode_functions.py .....................F...............FFFFFF.F [ 98%]
 F                                                                        [100%]
 
-======================== 44 failed, 47 passed in 4.71s =========================
+======================== 44 failed, 47 passed in 4.81s =========================
 ************* Module postcode_cli
 postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
 postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
@@ -18,6 +18,7 @@ postcode_cli.py:37:11: C0121: Comparison 'completions == None' should be 'comple
 postcode_cli.py:40:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
 postcode_cli.py:20:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
 ************* Module postcode_functions
+postcode_functions.py:89:0: C0305: Trailing newlines (trailing-newlines)
 postcode_functions.py:7:0: C0103: Constant name "base_url" doesn't conform to UPPER_CASE naming style (invalid-name)
 postcode_functions.py:13:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
 postcode_functions.py:20:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
@@ -39,5 +40,5 @@ postcode_functions.py:5:0: C0411: standard import "json" should be placed before
 postcode_functions.py:4:0: W0611: Unused import os (unused-import)
 
 ------------------------------------------------------------------
-Your code has been rated at 6.74/10 (previous run: 6.74/10, +0.00)
+Your code has been rated at 6.55/10 (previous run: 6.55/10, +0.00)
 
