@@ -1,7 +1,44 @@
 """A CLI application for interacting with the Postcode API."""
 
 from argparse import ArgumentParser
+from postcode_functions import get_postcode_completions, validate_postcode
+
+
+def parse_arguments() -> Namespace:
+    """"""
+    """Builds the parser and returns the arguments
+     the user provided"""
+    parser = ArgumentParser(
+        description="")
+    parser.add_argument(
+        "--mode", "-m", help="only accepts validate or complete", required=True, type=str)
+    parser.add_argument(
+        "postcode",  help="optional argument for whether to export or not", required=True, type=str)
+    return parser.parse_args()
+
+
+def main():
+    """"""
+    args = parse_arguments()
+    post_code = args.postcode
+    mode = args.mode
+    while mode.lower() != "validate" or mode.lower() != "complete":
+        mode = input("You must chose either(validate/complete)")
+        mode.lower()
+    if mode == "validate":
+        if validate_postcode(post_code):
+            return f"{post_code} is a valid postcode."
+        else:
+            return f"{post_code} is not a valid postcode."
+    elif mode == "complete":
+        completions = get_postcode_completions(post_code, 5)
+        if len(completions) == 0:
+            return f"No matches for {post_code}"
+        poss_postcodes = ""
+        for i in range(len(completions)):
+            poss_postcodes += f"{completions[i]}\n"
+        return poss_postcodes[:-1]
 
 
 if __name__ == "__main__":
-    pass
+    print(main())
