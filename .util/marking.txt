@@ -5,33 +5,45 @@ plugins: requests-mock-1.12.1, platformdirs-4.13.5
 collected 91 items
 
 test_postcode_cache.py FFFFFFFFFFFFF                                     [ 14%]
-test_postcode_cli.py FFF.FFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
-test_postcode_functions.py FFFFFFFFFF...FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF [ 98%]
+test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
+test_postcode_functions.py .....................F......FFF......FFFFFFFF [ 98%]
 F                                                                        [100%]
 
-======================== 81 failed, 10 passed in 0.67s =========================
+======================== 52 failed, 39 passed in 3.94s =========================
 ************* Module postcode_cli
-postcode_cli.py:7:0: C0304: Final newline missing (missing-final-newline)
-postcode_cli.py:3:0: W0611: Unused ArgumentParser imported from argparse (unused-import)
+postcode_cli.py:7:0: C0112: Empty function docstring (empty-docstring)
+postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
+postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
+postcode_cli.py:20:0: C0112: Empty function docstring (empty-docstring)
+postcode_cli.py:29:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+postcode_cli.py:38:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
+postcode_cli.py:20:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
 ************* Module postcode_functions
-postcode_functions.py:12:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)
-postcode_functions.py:18:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)
-postcode_functions.py:15:15: W0613: Unused argument 'cache' (unused-argument)
-postcode_functions.py:22:0: C0116: Missing function or method docstring (missing-function-docstring)
-postcode_functions.py:22:22: W0613: Unused argument 'postcode' (unused-argument)
-postcode_functions.py:26:0: C0116: Missing function or method docstring (missing-function-docstring)
-postcode_functions.py:26:30: W0613: Unused argument 'lat' (unused-argument)
-postcode_functions.py:26:42: W0613: Unused argument 'long' (unused-argument)
-postcode_functions.py:30:0: C0116: Missing function or method docstring (missing-function-docstring)
-postcode_functions.py:30:29: W0613: Unused argument 'postcode_start' (unused-argument)
-postcode_functions.py:34:0: C0116: Missing function or method docstring (missing-function-docstring)
-postcode_functions.py:34:26: W0613: Unused argument 'postcodes' (unused-argument)
+postcode_functions.py:7:0: C0103: Constant name "base_url" doesn't conform to UPPER_CASE naming style (invalid-name)
+postcode_functions.py:14:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)
+postcode_functions.py:20:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)
+postcode_functions.py:17:15: W0613: Unused argument 'cache' (unused-argument)
+postcode_functions.py:23:0: C0112: Empty function docstring (empty-docstring)
+postcode_functions.py:25:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:29:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
+postcode_functions.py:32:8: R1703: The if statement can be replaced with 'return bool(test)' (simplifiable-if-statement)
+postcode_functions.py:32:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+postcode_functions.py:32:11: C0121: Comparison 'is_postcode['result'] == True' should be 'is_postcode['result'] is True' if checking for the singleton value True, or 'is_postcode['result']' if testing for truthiness (singleton-comparison)
+postcode_functions.py:39:0: C0112: Empty function docstring (empty-docstring)
+postcode_functions.py:42:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:46:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
+postcode_functions.py:53:0: C0112: Empty function docstring (empty-docstring)
+postcode_functions.py:55:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:58:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
+postcode_functions.py:66:0: C0112: Empty function docstring (empty-docstring)
+postcode_functions.py:69:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:74:8: R1720: Unnecessary "elif" after "raise", replace only that "elif" with "if" (no-else-raise)
+postcode_functions.py:69:4: W0612: Unused variable 'base_url' (unused-variable)
 postcode_functions.py:4:0: C0411: standard import "os" should be placed before third party import "requests" (wrong-import-order)
 postcode_functions.py:5:0: C0411: standard import "json" should be placed before third party import "requests" (wrong-import-order)
-postcode_functions.py:3:0: W0611: Unused requests imported as req (unused-import)
 postcode_functions.py:4:0: W0611: Unused import os (unused-import)
 postcode_functions.py:5:0: W0611: Unused import json (unused-import)
 
 ------------------------------------------------------------------
-Your code has been rated at 0.00/10 (previous run: 0.00/10, +0.00)
+Your code has been rated at 5.51/10 (previous run: 5.51/10, +0.00)
 
