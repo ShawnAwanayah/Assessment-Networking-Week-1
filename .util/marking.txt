@@ -9,41 +9,35 @@ test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
 test_postcode_functions.py .....................F...............FFFFFF.F [ 98%]
 F                                                                        [100%]
 
-======================== 44 failed, 47 passed in 4.74s =========================
+======================== 44 failed, 47 passed in 4.71s =========================
 ************* Module postcode_cli
-postcode_cli.py:7:0: C0112: Empty function docstring (empty-docstring)
 postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
 postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
-postcode_cli.py:20:0: C0112: Empty function docstring (empty-docstring)
-postcode_cli.py:30:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
-postcode_cli.py:36:11: C0121: Comparison 'completions == None' should be 'completions is None' (singleton-comparison)
-postcode_cli.py:39:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
+postcode_cli.py:31:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+postcode_cli.py:37:11: C0121: Comparison 'completions == None' should be 'completions is None' (singleton-comparison)
+postcode_cli.py:40:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
 postcode_cli.py:20:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
 ************* Module postcode_functions
 postcode_functions.py:7:0: C0103: Constant name "base_url" doesn't conform to UPPER_CASE naming style (invalid-name)
 postcode_functions.py:13:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
 postcode_functions.py:20:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
-postcode_functions.py:24:0: C0112: Empty function docstring (empty-docstring)
 postcode_functions.py:26:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
 postcode_functions.py:30:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
 postcode_functions.py:33:8: R1703: The if statement can be replaced with 'return bool(test)' (simplifiable-if-statement)
 postcode_functions.py:33:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
 postcode_functions.py:33:11: C0121: Comparison 'is_postcode['result'] == True' should be 'is_postcode['result'] is True' if checking for the singleton value True, or 'is_postcode['result']' if testing for truthiness (singleton-comparison)
-postcode_functions.py:40:0: C0112: Empty function docstring (empty-docstring)
 postcode_functions.py:43:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
 postcode_functions.py:47:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
 postcode_functions.py:50:11: C0121: Comparison 'response.get('result') != None' should be 'response.get('result') is not None' (singleton-comparison)
-postcode_functions.py:55:0: C0112: Empty function docstring (empty-docstring)
-postcode_functions.py:57:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
-postcode_functions.py:60:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
-postcode_functions.py:68:0: C0112: Empty function docstring (empty-docstring)
-postcode_functions.py:71:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
-postcode_functions.py:75:8: R1720: Unnecessary "elif" after "raise", replace only that "elif" with "if" (no-else-raise)
-postcode_functions.py:80:15: W3101: Missing timeout argument for method 'req.post' can cause your program to hang indefinitely (missing-timeout)
+postcode_functions.py:58:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:61:15: W3101: Missing timeout argument for method 'req.get' can cause your program to hang indefinitely (missing-timeout)
+postcode_functions.py:74:4: W0621: Redefining name 'base_url' from outer scope (line 7) (redefined-outer-name)
+postcode_functions.py:78:8: R1720: Unnecessary "elif" after "raise", replace only that "elif" with "if" (no-else-raise)
+postcode_functions.py:83:15: W3101: Missing timeout argument for method 'req.post' can cause your program to hang indefinitely (missing-timeout)
 postcode_functions.py:4:0: C0411: standard import "os" should be placed before third party import "requests" (wrong-import-order)
 postcode_functions.py:5:0: C0411: standard import "json" should be placed before third party import "requests" (wrong-import-order)
 postcode_functions.py:4:0: W0611: Unused import os (unused-import)
 
 ------------------------------------------------------------------
-Your code has been rated at 6.07/10 (previous run: 6.07/10, +0.00)
+Your code has been rated at 6.74/10 (previous run: 6.74/10, +0.00)
 
