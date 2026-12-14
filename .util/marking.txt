@@ -1,15 +1,15 @@
 ============================= test session starts ==============================
-platform linux -- Python 3.12.15, pytest-9.1.1, pluggy-1.7.0
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0
 rootdir: /home/runner/work/Assessment-Networking-Week-1/Assessment-Networking-Week-1
-plugins: requests-mock-1.12.1, platformdirs-4.13.5
+plugins: requests-mock-1.12.1, platformdirs-4.14.10
 collected 91 items
 
 test_postcode_cache.py FFFFFFFFF....                                     [ 14%]
-test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFF.F.....                    [ 49%]
+test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF                    [ 49%]
 test_postcode_functions.py .....................F...............FFFFFF.F [ 98%]
 F                                                                        [100%]
 
-======================== 44 failed, 47 passed in 4.81s =========================
+======================== 50 failed, 41 passed in 0.25s =========================
 ************* Module postcode_cli
 postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
 postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
