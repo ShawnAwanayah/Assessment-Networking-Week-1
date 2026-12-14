@@ -9,14 +9,12 @@ test_postcode_cli.py FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF                    [ 49%]
 test_postcode_functions.py ............................................. [ 98%]
 .                                                                        [100%]
 
-======================== 32 failed, 59 passed in 0.10s =========================
+======================== 32 failed, 59 passed in 0.08s =========================
 ************* Module postcode_cli
-postcode_cli.py:7:25: E0602: Undefined variable 'Namespace' (undefined-variable)
 postcode_cli.py:9:4: W0105: String statement has no effect (pointless-string-statement)
-postcode_cli.py:31:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
-postcode_cli.py:37:11: C0121: Comparison 'completions == None' should be 'completions is None' (singleton-comparison)
-postcode_cli.py:40:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
-postcode_cli.py:20:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+postcode_cli.py:30:8: R1705: Unnecessary "else" after "return", remove the "else" and de-indent the code inside it (no-else-return)
+postcode_cli.py:36:11: C0121: Comparison 'completions == None' should be 'completions is None' (singleton-comparison)
+postcode_cli.py:39:8: C0200: Consider using enumerate instead of iterating with range and len (consider-using-enumerate)
 ************* Module postcode_functions
 postcode_functions.py:7:0: C0103: Constant name "base_url" doesn't conform to UPPER_CASE naming style (invalid-name)
 postcode_functions.py:15:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
@@ -37,5 +35,5 @@ postcode_functions.py:4:0: C0411: standard import "os" should be placed before t
 postcode_functions.py:5:0: C0411: standard import "json" should be placed before third party import "requests" (wrong-import-order)
 
 ------------------------------------------------------------------
-Your code has been rated at 7.48/10 (previous run: 7.48/10, +0.00)
+Your code has been rated at 8.00/10 (previous run: 8.00/10, +0.00)
 
