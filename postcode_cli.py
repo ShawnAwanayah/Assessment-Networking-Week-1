@@ -4,7 +4,7 @@ from argparse import ArgumentParser
 from postcode_functions import get_postcode_completions, validate_postcode
 
 
-def parse_arguments() -> Namespace:
+def parse_arguments():
     """Takes the arguements from the CL"""
     """Builds the parser and returns the arguments
      the user provided"""
@@ -24,15 +24,14 @@ def main():
     args = parse_arguments()
     post_code = args.postcode.strip()
     mode = args.mode.strip()
-    while mode.lower() not in ["validate", "complete"]:
-        mode = input("You must chose either(validate/complete)")
-        mode.lower()
+    while mode not in ["validate", "complete"]:
+        mode = input("You must chose either(validate/complete)").lower()
     if mode == "validate":
         if validate_postcode(post_code):
             return f"{post_code.upper().strip()} is a valid postcode."
         else:
             return f"{post_code.upper().strip()} is not a valid postcode."
-    elif mode == "complete":
+    else:
         completions = get_postcode_completions(post_code, 5)
         if completions == None:
             return f"No matches for {post_code.upper()}."
